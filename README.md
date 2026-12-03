@@ -1,6 +1,7 @@
-# EarthSignal
+# EarthSignal - Space Apps Global Nominee!!!
 
 **Is it really changing in your district? NASA data, tested for significance, turned into action.**
+*https://www.spaceappschallenge.org/2026/find-a-team/team-friday/?tab=details*
 
 Team Friday · NASA Space Apps Challenge 2026 · *Be an Earth System Trend Detective!*
 
